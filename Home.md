@@ -38,3 +38,6 @@
 - イガイガ https://sketchfab.com/3d-models/spiked-ball-b03e6a597b794953977c7d60c27492bd
 - ステージ https://sketchfab.com/3d-models/lets-go-to-the-beach-beach-themed-diorama-b8784396e5f6424e88b036949164a473
 - スカイボックス(ステージ使わない場合) https://sketchfab.com/3d-models/skybox-2-sunny-day-at-the-beach-anime-style-59437b94f4bc4878af06ce4436e8e946
+
+## Unity Roomへのアップロード方法
+- こちらのページを参考にアップロードしてください https://dkrevel.com/makegame-beginner/unityroom/
