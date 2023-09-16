@@ -31,7 +31,8 @@
 - (14h)飛んでくる間隔をランダムにします
 - (20h)マウスで剣の左右位置を変更できるようにして、飛んでくるものと位置を合わせてマウスクリックしないといけないようにします
 
-### アセットリスト（全てCC BYもしくはCC0）
+### アセットリスト（全て再配布可）
+- キャラクター https://unity-chan.com/contents/guideline/
 - 武器 https://sketchfab.com/3d-models/neon-blade-sword-e3caffae38ff43aea3476cea700b6a00
 - ボール https://sketchfab.com/3d-models/beach-ball-free-download-c915a99e9bae4dbe8dd7be3215e19ba0
 - イガイガ https://sketchfab.com/3d-models/spiked-ball-b03e6a597b794953977c7d60c27492bd
