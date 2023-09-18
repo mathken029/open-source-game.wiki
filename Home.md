@@ -35,8 +35,9 @@
 ### アセットリスト（全て再配布可）
 - キャラクター https://unity-chan.com/contents/guideline/
 - 武器 https://sketchfab.com/3d-models/neon-blade-sword-e3caffae38ff43aea3476cea700b6a00
+- スイカ https://sketchfab.com/3d-models/watermelon-294b5774d94141358a7b6b1708860dde
 - 爆弾 https://sketchfab.com/3d-models/just-a-simple-bomb-2bafad6b952942d6bdf43aea2016f503
-- イガイガ https://sketchfab.com/3d-models/spiked-ball-b03e6a597b794953977c7d60c27492bd
+- 鉄球 https://sketchfab.com/3d-models/spiked-ball-b03e6a597b794953977c7d60c27492bd
 
 ### 使わないアセット
 - ボール https://sketchfab.com/3d-models/beach-ball-free-download-c915a99e9bae4dbe8dd7be3215e19ba0
