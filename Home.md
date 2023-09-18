@@ -33,8 +33,11 @@
 ### アセットリスト（全て再配布可）
 - キャラクター https://unity-chan.com/contents/guideline/
 - 武器 https://sketchfab.com/3d-models/neon-blade-sword-e3caffae38ff43aea3476cea700b6a00
-- ボール https://sketchfab.com/3d-models/beach-ball-free-download-c915a99e9bae4dbe8dd7be3215e19ba0
+- 爆弾 https://sketchfab.com/3d-models/just-a-simple-bomb-2bafad6b952942d6bdf43aea2016f503
 - イガイガ https://sketchfab.com/3d-models/spiked-ball-b03e6a597b794953977c7d60c27492bd
+
+### 使わないアセット
+- ボール https://sketchfab.com/3d-models/beach-ball-free-download-c915a99e9bae4dbe8dd7be3215e19ba0
 - ステージ https://sketchfab.com/3d-models/lets-go-to-the-beach-beach-themed-diorama-b8784396e5f6424e88b036949164a473
 - スカイボックス(ステージ使わない場合) https://sketchfab.com/3d-models/skybox-2-sunny-day-at-the-beach-anime-style-59437b94f4bc4878af06ce4436e8e946
 
