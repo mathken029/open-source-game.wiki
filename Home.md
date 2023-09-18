@@ -39,6 +39,11 @@
 - 爆弾 https://sketchfab.com/3d-models/just-a-simple-bomb-2bafad6b952942d6bdf43aea2016f503
 - 鉄球 https://sketchfab.com/3d-models/spiked-ball-b03e6a597b794953977c7d60c27492bd
 
+### 効果音
+- Explosion01 https://otologic.jp/free/se/explosion01.html
+- Cut01 https://otologic.jp/free/se/cut01.html
+- Onoma-Impact08 https://otologic.jp/free/se/impact01.html
+
 ### 使わないアセット
 - ボール https://sketchfab.com/3d-models/beach-ball-free-download-c915a99e9bae4dbe8dd7be3215e19ba0
 - ステージ https://sketchfab.com/3d-models/lets-go-to-the-beach-beach-themed-diorama-b8784396e5f6424e88b036949164a473
