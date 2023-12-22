@@ -7,6 +7,15 @@
 
 - 現在、『地獄スイカ割り』というゲームをサンプルとして遊べます
 
+## スクリプト
+
+以下がメインのスクリプトフォルダです。
+- Assets/vr-action-game-kit/Scripts
+
+上記以外に、以下のスクリプトにも攻撃・移動関連処理が書かれています
+- Assets/UnityChan/Scripts/UnityChanControlScriptWithRgidBody.cs
+- Assets/UnityChan/Scripts/IKCtrlRightHand.cs
+
 ### WebGL（3D）でのプレイ・ビルド方法
 
 - Hierarchyの3Dの部分のゲームオブジェクトを有効化し、VRの部分のゲームオブジェクトを無効化してプレイ・ビルドします
